@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Downloaded data and everything built from it: this repository ships code only.
+# See data/sources.csv and scripts/download_data.py.
+/raw/
+/data/*/
+/priors/
+/agents/
+/results/
+/logs/
+/hroot/
+experiments/**/results/
+experiments/**/runs/
+experiments/**/figures/
+experiments/**/hroot/
+experiments/**/state/
+local.sh

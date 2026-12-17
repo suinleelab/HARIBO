@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "HARIBO: Harnessing AI co-scientist priors Robustly Into Bayesian Optimization"
+abstract: >-
+  Code for "When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop
+  Bayesian Optimization". An AI co-scientist's prior enters a Bayesian optimization surrogate
+  as one extra feature whose coefficient is learned from the measurements, so the loop
+  exploits an informative prior, ignores an uninformative one, and inverts a misleading one.
+type: software
+license: MIT
+repository-code: "https://github.com/suinleelab/HARIBO"
+authors:
+  - family-names: Yun
+    given-names: Sukwon
+    affiliation: University of Washington
+  - family-names: Chen
+    given-names: Xiaojian
+    affiliation: University of Washington
+  - family-names: Lee
+    given-names: Su-In
+    affiliation: University of Washington
+preferred-citation:
+  type: conference-paper
+  title: "When to Trust Your AI Co-Scientist? Learning Prior Reliability in Closed-Loop Bayesian Optimization"
+  authors:
+    - family-names: Yun
+      given-names: Sukwon
+    - family-names: Chen
+      given-names: Xiaojian
+    - family-names: Lee
+      given-names: Su-In
+  collection-title: "International Conference on Learning Representations (ICLR)"
+  year: 2027
+  url: "https://arxiv.org/abs/2612.08735"
+identifiers:
+  - type: other
+    value: "arXiv:2612.08735"
+    description: The arXiv preprint of the paper.
